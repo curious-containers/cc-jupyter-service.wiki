@@ -22,7 +22,7 @@ For the following process it is assumed that there is a cc-jupyter-service locat
     - *Notebook-Token*: A token that can be used (in combination with the *NotebookID*) to authorize someone the access to the notebook data.
     - *RED-Document*: The RED data containing the *Notebook-ID* and the *Notebook-Token* to be executed on the agency.
 
-  The *Noteboook-ID* and the *Notebook-Token* is saved into the database of the **CC-JUPYTER-SERVICE**. The *JupyterNotebook* is also saved to be accessible by the agency.
+    The *Noteboook-ID* and the *Notebook-Token* is saved into the database of the **CC-JUPYTER-SERVICE**. The *JupyterNotebook* is also saved to be accessible by the agency.
 
 4. The *RED-Document* is sent to the **CC-AGENCY**.
 
